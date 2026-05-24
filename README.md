@@ -4,8 +4,6 @@ Projeto de automacao web com Robot Framework, SeleniumLibrary, Chrome e GitHub A
 
 Aplicacao alvo: https://automationexercise.com
 
-Nivel pretendido: QA Pleno / Nivel 2, com foco em organizacao, manutencao, CI, risco e evidencias.
-
 ## Objetivo
 
 Validar jornadas criticas de autenticacao, onboarding de cliente e transacao simulada, com foco em organizacao, legibilidade, rastreabilidade e boas praticas esperadas para QA Pleno/Senior.
