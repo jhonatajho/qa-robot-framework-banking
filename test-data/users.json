@@ -1,0 +1,27 @@
+{
+  "invalid_user": {
+    "email": "invalid.qa.bank@example.com",
+    "password": "WrongPassword123!"
+  },
+  "new_customer": {
+    "name": "Marina Compliance",
+    "email_prefix": "marina.compliance",
+    "password": "BankingPass123!",
+    "first_name": "Marina",
+    "last_name": "Compliance",
+    "company": "QA Banking Labs",
+    "address": "Avenida Paulista, 1000",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Toronto",
+    "zipcode": "M5H2N2",
+    "mobile": "11999990000"
+  },
+  "payment": {
+    "card_name": "Marina Compliance",
+    "card_number": "4111111111111111",
+    "cvc": "123",
+    "expiration_month": "12",
+    "expiration_year": "2030"
+  }
+}
